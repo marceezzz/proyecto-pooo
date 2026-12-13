@@ -1,10 +1,7 @@
 package src;
 
-import java.io.Serializable;
-
 // Atributos
-public class Pedido implements Serializable, Facturable {
-    private static final long serialVersionUID = 1L;
+public class Pedido implements Facturable {
   private Cliente cliente; // Lo estoy relacionando directamente con la clase cliente
   private Producto[] items; //Lista de productos para comprar
   private boolean finalizado; // si el pedido esta finalizado o esta en curso
@@ -96,9 +93,8 @@ public void Mostrar() {
     System.out.println("Total: $" + calcularTotal() + "\n");
 
 }
-
-@Override
-public double getTotal() {
-    return calcularTotal();
-}
+  @Override
+    public double getTotal() {
+        return calcularTotal();
+    }
 }

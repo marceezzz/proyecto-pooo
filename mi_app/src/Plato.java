@@ -1,9 +1,6 @@
 package src;
 
-import java.io.Serializable;
-
-public class Plato extends Producto implements Serializable {
-    private static final long serialVersionUID = 1L;
+public class Plato extends Producto {
 
     public Plato(String nombre, int precio, int cantidad) {
         super(nombre, precio, cantidad);

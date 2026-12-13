@@ -1,12 +1,9 @@
 package src;
 
-import java.io.Serializable;
-
 
 // Plano del local de Ricos BBq: una matriz de mesas.
 // Las filas y columnas que recibe cada método empiezan en 1 (como las cuenta el usuario).
-public class LocalRestaurante implements Serializable {
-    private static final long serialVersionUID = 1L;
+public class LocalRestaurante {
 
     // Atributo: la matriz de objetos Mesa
     private Mesa[][] mesas;

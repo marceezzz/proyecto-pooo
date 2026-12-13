@@ -1,31 +1,18 @@
-# Proyecto POO: Ricos BBQ
-
-## Integrantes
+# proyecto-poo
+|INTEGRANTES|
 - Kevin Eduardo Lesmes Leiva
 - Marcela Sofia Pineda Rodriguez
 - Juan David Pinzon Hurtado
 - Diego Andres Betancourt Garcia
 - Helen Tatiana Hernandez Moreno
 
-## Requisitos
-- JDK 17 o superior.
-- NetBeans opcional; el proyecto conserva la configuración Ant de NetBeans.
+|INSTRUCCIONES PARA CORRER EL PROGRAMA|
+Instalar el JKD en su ultima versión, luego descargar los archivos del repositorio, se recomienda compilarlos y ejecutarlos en un IDE
 
-## Ejecución
-Al ejecutar `src.Main` sin argumentos se abre la interfaz gráfica. También se puede iniciar desde la consola con el argumento `--consola`.
+## Separación lógica–interfaz
 
-Desde la raíz del repositorio, una compilación directa puede hacerse así:
+- `src.interfaz.InterfazRestaurante` contiene los componentes Swing y adapta las acciones del usuario a llamadas al servicio.
+- `src.logica.RestauranteService` centraliza las operaciones del restaurante y coordina las clases del modelo.
+- `src.Main` solamente inicia la interfaz.
 
-```sh
-javac --release 17 -d build/classes mi_app/src/*.java
-java -cp build/classes src.Main
-```
-
-Para la versión de consola:
-
-```sh
-java -cp build/classes src.Main --consola
-```
-
-## Datos guardados
-El programa guarda inventario, mesas, pedidos, facturas, caja, ventas y el pedido en curso en `datos/restaurante.dat`, relativo al directorio de ejecución. La interfaz guarda los cambios al realizarlos y vuelve a guardar al cerrar la ventana.
+La interfaz no manipula directamente productos, pedidos, mesas, caja ni facturas. Para agregar reglas del negocio, deben implementarse en `RestauranteService` o en las clases del modelo, no en los listeners o en la ventana.

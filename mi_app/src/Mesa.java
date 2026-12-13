@@ -1,13 +1,11 @@
-package src;
 
-import java.io.Serializable;
+package src;
 
 /**
  *
  * @author PC
  */
-public class Mesa implements Serializable {
-    private static final long serialVersionUID = 1L;
+public class Mesa {
     //atributos
     private int numero;
     private boolean ocupada;
@@ -37,7 +35,7 @@ public class Mesa implements Serializable {
         return "L";
     }
     public void ocupar() throws MesaOcupadaException {
-        if (ocupada) {
+        if (ocupada){
             throw new MesaOcupadaException("La mesa ya esta ocupada");
         }
         ocupada = true;
@@ -67,7 +65,7 @@ public class Mesa implements Serializable {
 
     
     public String toString(){
-        return "Mesa #: " + numero + "" + "Ocupada: " + ocupada  + "" + "Reservada: " + this.reservada;
+        return "Mesa #: " + numero + "\n" + "Ocupada: " + ocupada  + "\n" + "Reservada: " + this.reservada;
     }
 
 

@@ -1,9 +1,6 @@
 package src;
 
-import java.io.Serializable;
-
-public class Factura implements Serializable, Facturable {
-    private static final long serialVersionUID = 1L;
+public class Factura implements Facturable {
     private String metodo;
     private Pedido pedido;
     private int numeroFactura;
@@ -43,9 +40,10 @@ public void MostrarFactura(){
     System.out.println("Metodo de pago: " + metodo);
     System.out.println("Total pagado: $" + totalPagado + "\n");
 }
-
     @Override
     public double getTotal() {
         return totalPagado;
     }
 }
+
+

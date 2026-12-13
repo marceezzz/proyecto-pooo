@@ -1,14 +1,11 @@
 package src;
 
-import java.io.Serializable;
-
 
 
 //Esta clase sirve para crear productos
 
 
-public abstract class Producto implements Serializable {
-    private static final long serialVersionUID = 1L;
+public abstract class Producto {
     //atributos
     private String nombre;
     private int precio; 
@@ -29,13 +26,13 @@ public abstract class Producto implements Serializable {
     }
 
     //Getters
-    String getNombre(){
+    public String getNombre(){
         return nombre;
     }
-    int getPrecio(){
+    public int getPrecio(){
         return precio;
     }
-    int getCantidad(){
+    public int getCantidad(){
         return cantidad;
     }
 
