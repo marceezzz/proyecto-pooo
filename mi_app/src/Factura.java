@@ -4,10 +4,10 @@ import java.io.Serializable;
 
 public class Factura implements Serializable, Facturable {
     private static final long serialVersionUID = 1L;
-    private String metodo;
+    private String metodo;//1
     private Pedido pedido;
-    private int numeroFactura;
-    private double totalPagado;
+    private int numeroFactura;//2
+    private double totalPagado;//3
 
 //Constructor
 public Factura(Pedido pedido, int metodo, int numeroFactura, double totalPagado){
