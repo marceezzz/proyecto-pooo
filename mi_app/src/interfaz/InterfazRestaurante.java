@@ -281,7 +281,7 @@ public class InterfazRestaurante extends JFrame {
         int numero = servicio.getNumeroMesa(fila, columna);
         String estado = servicio.getEstadoMesa(numero);
         Object[] opciones = "L".equals(estado) ? new Object[]{"Ocupar", "Reservar", "Cancelar"}
-                : "R".equals(estado) ? new Object[]{"Liberar reserva", "Ocupar", "Cancelar"}
+                : "R".equals(estado) ? new Object[]{"Liberar reserva", "Cancelar"}
                 : new Object[]{"Liberar", "Cancelar"};
         int opcion = JOptionPane.showOptionDialog(this, "Mesa " + numero + " · " + estadoMesa(estado),
                 "Estado de mesa", JOptionPane.DEFAULT_OPTION, JOptionPane.PLAIN_MESSAGE, null, opciones, opciones[0]);
