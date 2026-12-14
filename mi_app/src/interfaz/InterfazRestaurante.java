@@ -267,6 +267,9 @@ public class InterfazRestaurante extends JFrame {
                 panelMesas.add(b);
             }
         }
+        int libres = servicio.listarMesasLibres().size();
+        int total = servicio.getFilasMesas() * servicio.getColumnasMesas();
+        resumenMesas.setText("Mesas disponibles: " + libres + " de " + total);
         panelMesas.revalidate(); panelMesas.repaint();
         refrescarSelectorMesas();
     }
