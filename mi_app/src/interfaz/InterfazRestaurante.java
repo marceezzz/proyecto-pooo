@@ -51,6 +51,7 @@ public class InterfazRestaurante extends JFrame {
     private JTextField cantidadProducto;
     private JComboBox<String> categoriaProducto;
     private JPanel panelMesas;
+    private JLabel resumenMesas;
     private JTextField nombreCliente;
     private JComboBox<String> mesaCliente;
     private JComboBox<RestauranteService.ProductoInfo> selectorProducto;
