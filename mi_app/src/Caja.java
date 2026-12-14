@@ -68,6 +68,7 @@ public class Caja implements Serializable {
   }
  
   //registrarVenta = retorna el total cobrado o -1 si es invalido
+ //actualiza ingresos pedidos atentidos y recargos acumulados
   public double registrarVenta (double subtotal , int metodo){
     final int EFECTIVO = 1 ;
  
