@@ -241,6 +241,11 @@ public class InterfazRestaurante extends JFrame {
         panelMesas.setOpaque(false);
         panelMesas.setBorder(BorderFactory.createEmptyBorder(10, 30, 20, 30));
         root.add(panelMesas, BorderLayout.CENTER);
+        resumenMesas = new JLabel();
+        resumenMesas.setFont(new Font("SansSerif", Font.BOLD, 16));
+        resumenMesas.setForeground(VERDE);
+        resumenMesas.setHorizontalAlignment(JLabel.CENTER);
+        root.add(resumenMesas, BorderLayout.SOUTH);
         refrescarMesas();
         return root;
     }
