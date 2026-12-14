@@ -1,11 +1,14 @@
 package src;
 
+import java.io.Serializable;
+
 
 
 //Esta clase sirve para crear productos
 
 
-public abstract class Producto {
+public abstract class Producto implements Serializable {
+    private static final long serialVersionUID = 1L;
     //atributos
     private String nombre;
     private int precio; 
@@ -66,8 +69,5 @@ public abstract class Producto {
     @Override 
     public String toString(){
         return "Nombre: " + nombre + "\n" + "Precio: " + precio + "\n" + "Cantidad: " + cantidad + "\n" ;
-    }
-
-    static void main(String[] args){
     }
 }
